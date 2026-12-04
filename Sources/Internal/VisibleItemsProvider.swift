@@ -710,7 +710,7 @@ final class VisibleItemsProvider {
     }
 
     context.maxMonthHeight = max(
-      frameProvider.maxMonthHeight(monthHeaderHeight: monthHeaderHeight),
+      monthFrame.height,
       context.maxMonthHeight
     )
 
